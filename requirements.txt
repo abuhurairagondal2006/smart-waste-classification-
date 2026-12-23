@@ -1,0 +1,10 @@
+tensorflow==2.22.1
+keras==3.16.0
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+pillow
+streamlit==1.69.0
+jupyter

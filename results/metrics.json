@@ -1,0 +1,20 @@
+{
+  "test_images": 369,
+  "test_loss": 0.8062193393707275,
+  "test_accuracy": 0.6937669515609741,
+  "macro_precision": 0.695923632610939,
+  "macro_recall": 0.6891235334713596,
+  "macro_f1": 0.689983248789219,
+  "weighted_precision": 0.6997096998833766,
+  "weighted_recall": 0.6937669376693767,
+  "weighted_f1": 0.6942191754714505,
+  "threshold": 0.6,
+  "validation_threshold": {
+    "answered": 0.6178861788617886,
+    "accuracy_when_answered": 0.7982456140350878
+  },
+  "test_threshold": {
+    "answered": 0.5501355013550135,
+    "accuracy_when_answered": 0.8374384236453202
+  }
+}
